@@ -1,0 +1,26 @@
+{
+  "foundAt": "2026-12-02T13:00:00Z",
+  "foundBy": "refresh",
+  "id": "de-corpos-presentes",
+  "interests": [
+    "dance",
+    "literature"
+  ],
+  "kind": "collective",
+  "lastNew": "2026-11-26",
+  "lastRead": "2026-12-02T13:00:00Z",
+  "name": "De Corpos Presentes (contemporary performing arts platform)",
+  "notes": "Runs cycles at NORMAL and elsewhere; also book presentations. Announces mainly on Instagram.",
+  "place": "A Coruña",
+  "read": [
+    {
+      "how": "instagram",
+      "url": "https://www.instagram.com/decorpospresentes/"
+    },
+    {
+      "how": "page",
+      "url": "https://decorpospresentes.gal"
+    }
+  ],
+  "status": "active"
+}

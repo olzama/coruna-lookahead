@@ -1,34 +1,42 @@
 {
- "id": "normal-udc",
- "name": "NORMAL, Universidade da Coruña's cultural space",
- "kind": "venue",
- "place": "A Coruña",
- "interests": [
-  "dance",
-  "art",
-  "music",
-  "literature",
-  "cinema",
-  "chamber"
- ],
- "read": [
-  {
-   "how": "rss",
-   "url": "https://normal.udc.es/feed/"
-  },
-  {
-   "how": "page",
-   "url": "https://normal.udc.es/actividades/"
-  },
-  {
-   "how": "page",
-   "url": "https://normal.udc.es/exposicions/"
-  }
- ],
- "notes": "Programme announced as news posts (often weeks ahead), with dates inside the post text; the feed has titles only, so open each post.",
- "foundBy": "refresh",
- "foundAt": "2026-12-02T12:30:00Z",
- "lastRead": "2026-12-02T12:30:00Z",
- "lastNew": "2026-11-26",
- "status": "active"
+  "foundAt": "2026-12-02T12:30:00Z",
+  "foundBy": "refresh",
+  "id": "normal-udc",
+  "interests": [
+    "dance",
+    "art",
+    "music",
+    "literature",
+    "cinema",
+    "chamber"
+  ],
+  "kind": "venue",
+  "lastNew": "2026-11-26",
+  "lastRead": "2026-12-02T12:30:00Z",
+  "name": "NORMAL, Universidade da Coruña's cultural space",
+  "notes": "Programme announced as news posts (often weeks ahead), with dates inside the post text; the feed has titles only, so open each post. The feed omits workshop and exhibition pages: read /obradoiros/ and /exposicions/ too. Instagram also carries collaborators' posts (tags lead to new sources).",
+  "place": "A Coruña",
+  "read": [
+    {
+      "how": "rss",
+      "url": "https://normal.udc.es/feed/"
+    },
+    {
+      "how": "page",
+      "url": "https://normal.udc.es/actividades/"
+    },
+    {
+      "how": "page",
+      "url": "https://normal.udc.es/obradoiros/"
+    },
+    {
+      "how": "page",
+      "url": "https://normal.udc.es/exposicions/"
+    },
+    {
+      "how": "instagram",
+      "url": "https://www.instagram.com/istoenormal/"
+    }
+  ],
+  "status": "active"
 }
