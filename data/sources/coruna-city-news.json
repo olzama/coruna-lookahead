@@ -1,0 +1,23 @@
+{
+ "id": "coruna-city-news",
+ "name": "Concello da Coruña: news",
+ "kind": "city news",
+ "place": "A Coruña",
+ "interests": [
+  "art",
+  "architecture",
+  "*"
+ ],
+ "read": [
+  {
+   "how": "page",
+   "url": "https://www.coruna.gal/web/gl/actualidade/novas"
+  }
+ ],
+ "notes": "Some exhibitions and cycles are announced only here.",
+ "foundBy": "refresh",
+ "foundAt": "2026-12-02T12:30:00Z",
+ "lastRead": "",
+ "lastNew": "",
+ "status": "active"
+}

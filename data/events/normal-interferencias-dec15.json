@@ -1,0 +1,27 @@
+{
+  "cat": "chamber",
+  "dates": [
+    {
+      "d": "2026-12-15",
+      "t": "20:00"
+    }
+  ],
+  "id": "normal-interferencias-dec15",
+  "note": "Student soloists and chamber groups in a cycle pairing music with university spaces; further NORMAL dates 27 Apr, 4 and 11 May 2027.",
+  "people": [
+    "Conservatorio Superior de Música da Coruña"
+  ],
+  "pick": 2,
+  "price": "free (until full)",
+  "q": 4,
+  "rare": 0,
+  "series": "interferencias",
+  "source": "refresh",
+  "src": "https://normal.udc.es/interferencias-%c2%b7-musica-e-espazo-en-dialogo-cinco-concertos-en-normal/",
+  "t": "Interferencias: Conservatory students in concert",
+  "tbc": "Programme for 15 Dec not published.",
+  "updatedAt": "2026-12-02T12:17:02Z",
+  "v": "NORMAL (UDC), Sala expositiva, Paseo de Ronda 47",
+  "who": "Conservatorio Superior de Música da Coruña",
+  "works": []
+}

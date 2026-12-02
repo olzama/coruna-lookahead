@@ -1,0 +1,21 @@
+{
+ "id": "seoane",
+ "name": "Fundación Luis Seoane",
+ "kind": "venue",
+ "place": "A Coruña",
+ "interests": [
+  "art"
+ ],
+ "read": [
+  {
+   "how": "page",
+   "url": "https://www.luisseoane.gal"
+  }
+ ],
+ "notes": "",
+ "foundBy": "refresh",
+ "foundAt": "2026-12-02T12:30:00Z",
+ "lastRead": "",
+ "lastNew": "",
+ "status": "active"
+}

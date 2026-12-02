@@ -1,0 +1,23 @@
+{
+ "id": "fundacion-barrie",
+ "name": "Fundación Barrié",
+ "kind": "venue",
+ "place": "A Coruña",
+ "interests": [
+  "art",
+  "science",
+  "chamber"
+ ],
+ "read": [
+  {
+   "how": "page",
+   "url": "https://www.fundacionbarrie.org"
+  }
+ ],
+ "notes": "/actividades returned 404 on 2026-11-26; find the current listing.",
+ "foundBy": "refresh",
+ "foundAt": "2026-12-02T12:30:00Z",
+ "lastRead": "",
+ "lastNew": "",
+ "status": "active"
+}

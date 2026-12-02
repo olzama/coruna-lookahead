@@ -1,0 +1,21 @@
+{
+ "id": "moito-conto",
+ "name": "Moito Conto bookshop",
+ "kind": "bookshop",
+ "place": "A Coruña",
+ "interests": [
+  "literature"
+ ],
+ "read": [
+  {
+   "how": "page",
+   "url": "https://moitoconto.com/agenda"
+  }
+ ],
+ "notes": "Best source for contemporary-author events.",
+ "foundBy": "refresh",
+ "foundAt": "2026-12-02T12:30:00Z",
+ "lastRead": "",
+ "lastNew": "",
+ "status": "active"
+}

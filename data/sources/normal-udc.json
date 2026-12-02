@@ -1,0 +1,34 @@
+{
+ "id": "normal-udc",
+ "name": "NORMAL, Universidade da Coruña's cultural space",
+ "kind": "venue",
+ "place": "A Coruña",
+ "interests": [
+  "dance",
+  "art",
+  "music",
+  "literature",
+  "cinema",
+  "chamber"
+ ],
+ "read": [
+  {
+   "how": "rss",
+   "url": "https://normal.udc.es/feed/"
+  },
+  {
+   "how": "page",
+   "url": "https://normal.udc.es/actividades/"
+  },
+  {
+   "how": "page",
+   "url": "https://normal.udc.es/exposicions/"
+  }
+ ],
+ "notes": "Programme announced as news posts (often weeks ahead), with dates inside the post text; the feed has titles only, so open each post.",
+ "foundBy": "refresh",
+ "foundAt": "2026-12-02T12:30:00Z",
+ "lastRead": "2026-12-02T12:30:00Z",
+ "lastNew": "2026-11-26",
+ "status": "active"
+}

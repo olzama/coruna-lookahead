@@ -1,0 +1,28 @@
+{
+ "id": "afundacion",
+ "name": "Afundación (Sede A Coruña)",
+ "kind": "venue",
+ "place": "A Coruña",
+ "interests": [
+  "art",
+  "chamber",
+  "literature",
+  "cinema"
+ ],
+ "read": [
+  {
+   "how": "page",
+   "url": "https://www.afundacion.org"
+  },
+  {
+   "how": "ticketing",
+   "url": "https://entradas.ataquilla.com/es/ventaentradas/recintos/294-auditorio-sede-afundacion-a-coruna"
+  }
+ ],
+ "notes": "Blocks fetchers (403); may show previous-year events.",
+ "foundBy": "refresh",
+ "foundAt": "2026-12-02T12:30:00Z",
+ "lastRead": "",
+ "lastNew": "",
+ "status": "active"
+}

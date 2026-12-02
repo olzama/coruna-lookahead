@@ -1,0 +1,25 @@
+{
+ "id": "coruna-city-agenda",
+ "name": "Concello da Coruña: cultural agenda (all categories)",
+ "kind": "city agenda",
+ "place": "A Coruña",
+ "interests": [
+  "*"
+ ],
+ "read": [
+  {
+   "how": "ical",
+   "url": "https://www.coruna.gal/buscadorresultadoical/es?site=cultura&argNumResultados=400&categoriaTipo=Suceso&argIdioma=es&parametros=DateRange%2CEventoNoPasado&argOrden=Fecha_Fin%2Cascending&argPlantItem=camposIcal%3Dtitulo"
+  },
+  {
+   "how": "page",
+   "url": "https://www.coruna.gal/web/es/actualidad/agenda"
+  }
+ ],
+ "notes": "Event page per suceso id; has price, times, ticket box.",
+ "foundBy": "refresh",
+ "foundAt": "2026-12-02T12:30:00Z",
+ "lastRead": "",
+ "lastNew": "",
+ "status": "active"
+}

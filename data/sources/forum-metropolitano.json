@@ -1,0 +1,30 @@
+{
+ "id": "forum-metropolitano",
+ "name": "Fórum Metropolitano (auditorium and cinema screens)",
+ "kind": "venue",
+ "place": "A Coruña",
+ "interests": [
+  "cinema",
+  "literature"
+ ],
+ "read": [
+  {
+   "how": "ticketing",
+   "url": "https://entradas.ataquilla.com/es/ventaentradas/recintos/255-forum-metropolitano"
+  },
+  {
+   "how": "ticketing",
+   "url": "https://entradas.ataquilla.com/es/ventaentradas/recintos/237-forum-sala-marilyn-monroe"
+  },
+  {
+   "how": "ticketing",
+   "url": "https://entradas.ataquilla.com/es/ventaentradas/recintos/238-forum-sala-fernando-rey"
+  }
+ ],
+ "notes": "Weekly cinema cycles post films days ahead.",
+ "foundBy": "refresh",
+ "foundAt": "2026-12-02T12:30:00Z",
+ "lastRead": "",
+ "lastNew": "",
+ "status": "active"
+}

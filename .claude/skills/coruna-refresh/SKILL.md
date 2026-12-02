@@ -5,7 +5,7 @@ description: Refresh the Coruña Lookahead digest — open-ended, profile-driven
 
 # Coruña Lookahead refresh
 
-The digest is `coruna-lookahead.html`, published at https://claude.ai/artifact/7GdwbbBHm11NWEP9tGReGn. Its listings live in the artifact's database: collections `events` and `exhibits` (readable by every viewer, writable by the owner), plus the owner-only `feedback`, `alerts` and `leads` (candidates not yet verified). The page renders whatever the database holds; the `EVENTS` / `EXHIBITS` arrays in the HTML are only a fallback snapshot for viewers without database access. `data/events/` and `data/exhibits/` hold a local copy of the documents. Three cloud routines also add and correct events and post alerts: a monthly 6-month deep scan, a weekly 30-day scan (Mondays) and a Thursday 10-day light scan. The owner reads the digest to decide how to spend evenings and weekends, so missing something they would have loved is the worst failure, and a wrong date or a link that makes them hunt is the second worst.
+The digest is `coruna-lookahead.html`, published at https://claude.ai/artifact/7GdwbbBHm11NWEP9tGReGn. Its listings live in the artifact's database: collections `events` and `exhibits` (readable by every viewer, writable by the owner), plus the owner-only `feedback`, `alerts`, `leads` (candidates not yet verified) and `sources` (the registry of places where relevant programmes are published). The page renders whatever the database holds; the `EVENTS` / `EXHIBITS` arrays in the HTML are only a fallback snapshot for viewers without database access. `data/events/` and `data/exhibits/` hold a local copy of the documents. Three cloud routines also add and correct events and post alerts: a monthly 6-month deep scan, a weekly 30-day scan (Mondays) and a Thursday 10-day light scan. The owner reads the digest to decide how to spend evenings and weekends, so missing something they would have loved is the worst failure, and a wrong date or a link that makes them hunt is the second worst.
 
 ## Principles
 
@@ -21,14 +21,19 @@ Write yourself a short brief before searching: what this person cares about now,
 
 ## 1. Discover broadly, not from a list
 
-The aim is recall. Fixed source lists and keyword lists miss things, so generate the search space fresh each time from the brief:
+The aim is recall. Two things work together: a remembered registry of sources, read in full every time, and fresh discovery that keeps extending it.
+
+- **Read the registry first.** List `sources` and read every active source's programme directly (feeds first, then agenda, news and ticket pages; open each post, since small venues often announce a whole cycle in one news post with the dates only in its text). Update `lastRead`, `lastNew` and the `read` list. Web search is not a substitute: search engines index small venues' new posts late or never, so when a search names a venue or organiser, open its own site.
+- **Extend the registry.** Every venue, organiser, collective, series or listing found to publish a relevant programme goes into `sources` (id, name, kind, place, interests, read [{how: rss|ical|page|ticketing, url}], notes, foundBy, foundAt, lastRead, lastNew, status). Prefer machine-readable feeds (WordPress sites usually serve `/feed/`). Never put names into the profile or prompts to make something findable; the registry is where remembered places belong.
+
+Generate the discovery search space fresh each time from the brief:
 
 - **Brainstorm angles** (aim for 30 or more): for each interest, ask what form it takes locally and who would organise it. Example: languages leads to the language schools (EOI), university philology faculties, cultural associations of Russian, Ukrainian, Greek and other communities, translation prizes and Galician-language institutions. A dog leads to adoption days, canicross, dog-friendly beaches and walks, shelter fundraisers and vet talks. Chess leads to clubs, simultaneous exhibitions, school and open tournaments and café chess nights. Include adjacent things the profile suggests but does not name: architecture, science talks, lectures by visiting writers, film clubs, choirs, early music, book fairs, markets of old books, nature walks, astronomy nights.
 - **Search in Spanish and Galician, and in English** where useful. Search for organisers and venues, not only for event types.
 - **Sweep the known structured sources**, every category and not a filtered subset:
   - the city agenda iCal (all categories; see project memory for the URL and IDs);
   - city news (coruna.gal novas), where some events appear only as announcements;
-  - each venue's own agenda (Palacio de la Ópera, OSG, Amigos de la Ópera, Rosalía, Colón, Fórum, Filmoteca, Barrié, Fundación MOP (Muelle de Batería), Afundación, Belas Artes, Fundación Luis Seoane, MUNCYT, Domus, Casa de las Ciencias, Aquarium, Kiosco Alfonso, Palacio Municipal, libraries, UDC and its cultural space Normal, independent and artist-run spaces, commercial galleries, bookshops such as Moito Conto and Formatos);
+  - each venue's own agenda: every kind of place where the owner's interests take form (opera house and concert halls, theaters, cinemas and film archives, museums, foundations, municipal halls, university and independent or artist-run spaces, commercial galleries, bookshops, libraries, science centers), whether or not it is in the registry yet;
   - Ataquilla, searched by each venue's name (browser method below), which also reveals events nobody else lists. One building often sells as several Ataquilla venues (the Fórum's cinema screens are separate from the Fórum itself), so a single venue page misses programmes.
 - **Read whole programmes, not highlights.** For each venue with a regular programme, list everything in the horizon from an official listing, then judge. Weekly programmes such as cinema cycles appear item by item only days ahead; the scans must recheck them. Multi-day runs (a film on Thursday to Saturday) are events, never filtered out as "not single-day".
 - **Follow leads**: every page found points to organisers, cycles and partner venues. Follow the promising ones one or two hops.

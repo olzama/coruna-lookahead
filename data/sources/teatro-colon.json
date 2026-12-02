@@ -1,0 +1,24 @@
+{
+ "id": "teatro-colon",
+ "name": "Teatro Colón",
+ "kind": "venue",
+ "place": "A Coruña",
+ "interests": [
+  "theater",
+  "dance",
+  "music",
+  "cinema"
+ ],
+ "read": [
+  {
+   "how": "ticketing",
+   "url": "https://entradas.ataquilla.com/es/ventaentradas/recintos/241-teatro-colon"
+  }
+ ],
+ "notes": "Also in the city agenda.",
+ "foundBy": "refresh",
+ "foundAt": "2026-12-02T12:30:00Z",
+ "lastRead": "",
+ "lastNew": "",
+ "status": "active"
+}

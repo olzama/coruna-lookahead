@@ -1,0 +1,21 @@
+{
+ "id": "filmoteca",
+ "name": "Filmoteca de Galicia",
+ "kind": "venue",
+ "place": "A Coruña",
+ "interests": [
+  "cinema"
+ ],
+ "read": [
+  {
+   "how": "page",
+   "url": "https://filmotecadegalicia.xunta.gal/gl/programacion"
+  }
+ ],
+ "notes": "Monthly programme; next month appears late in the month.",
+ "foundBy": "refresh",
+ "foundAt": "2026-12-02T12:30:00Z",
+ "lastRead": "",
+ "lastNew": "",
+ "status": "active"
+}

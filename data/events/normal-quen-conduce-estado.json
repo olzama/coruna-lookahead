@@ -1,0 +1,33 @@
+{
+  "cat": "art",
+  "dates": [
+    {
+      "d": "2026-12-10",
+      "t": "19:00"
+    }
+  ],
+  "fit": "Galician painters and Galician culture.",
+  "fitw": 1,
+  "id": "normal-quen-conduce-estado",
+  "note": "Art historian presents her book on the posters and artists (Castelao, Seoane, Maside, Díaz Pardo) of the 1936 Galician Statute campaign.",
+  "people": [
+    "Iria-Friné Rivera Vázquez"
+  ],
+  "pick": 3,
+  "price": "free",
+  "q": 6,
+  "rare": 1,
+  "series": "normal",
+  "source": "refresh",
+  "src": "https://normal.udc.es/normal-acolle-a-presentacion-do-libro-quen-conduce-o-estado-unha-publicacion-sobre-a-dimension-artistica-e-cultural-da-campana-do-estatuto-de-galicia-de-1936/",
+  "t": "Book talk: «Quen conduce o Estado» — art and the 1936 Statute campaign",
+  "tbc": "Admission not stated; NORMAL talks are usually free.",
+  "updatedAt": "2026-12-02T12:17:02Z",
+  "v": "NORMAL (UDC), Sala Cubo, Paseo de Ronda 47",
+  "who": "Iria-Friné Rivera Vázquez",
+  "works": [
+    "Castelao",
+    "Luís Seoane",
+    "Carlos Maside"
+  ]
+}

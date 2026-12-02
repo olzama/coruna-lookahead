@@ -1,0 +1,22 @@
+{
+ "id": "cgai",
+ "name": "CGAI (Centro Galego de Artes da Imaxe)",
+ "kind": "venue",
+ "place": "A Coruña",
+ "interests": [
+  "cinema",
+  "art"
+ ],
+ "read": [
+  {
+   "how": "page",
+   "url": "https://cgai.xunta.gal"
+  }
+ ],
+ "notes": "Current programme not yet located.",
+ "foundBy": "refresh",
+ "foundAt": "2026-12-02T12:30:00Z",
+ "lastRead": "",
+ "lastNew": "",
+ "status": "active"
+}

@@ -1,0 +1,31 @@
+{
+  "cat": "dance",
+  "dates": [
+    {
+      "d": "2026-12-04",
+      "t": "19:30"
+    }
+  ],
+  "fit": "Contemporary dance in a small venue, with sound and voice made live.",
+  "fitw": 1,
+  "id": "normal-fantasma-sonoro",
+  "note": "Performative dance solo in which the body produces sound and is transformed by it; closes this year's De Corpos Presentes cycle.",
+  "people": [
+    "Carlota Mantecón",
+    "De Corpos Presentes"
+  ],
+  "pick": 4,
+  "price": "free (until full)",
+  "q": 7,
+  "rare": 1,
+  "series": "de-corpos-presentes",
+  "source": "refresh",
+  "src": "https://normal.udc.es/de-corpos-presentes-regresa-a-normal-cun-ciclo-de-performance-danza-e-exploracion-sensorial/",
+  "t": "Fantasma sonoro (De Corpos Presentes)",
+  "updatedAt": "2026-12-02T12:17:02Z",
+  "v": "NORMAL (UDC), Sala de exposicións, Paseo de Ronda 47",
+  "who": "Carlota Mantecón",
+  "works": [
+    "Carlota Mantecón"
+  ]
+}

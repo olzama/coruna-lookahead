@@ -1,0 +1,21 @@
+{
+ "id": "ataquilla-search",
+ "name": "Ataquilla (ticket seller for most Galician venues)",
+ "kind": "ticketing",
+ "place": "A Coruña",
+ "interests": [
+  "*"
+ ],
+ "read": [
+  {
+   "how": "ticketing",
+   "url": "https://entradas.ataquilla.com/es/ventaentradas/resultados-busqueda?query=coru%C3%B1a"
+  }
+ ],
+ "notes": "Needs a real browser; search by each venue's name.",
+ "foundBy": "refresh",
+ "foundAt": "2026-12-02T12:30:00Z",
+ "lastRead": "",
+ "lastNew": "",
+ "status": "active"
+}

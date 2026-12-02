@@ -1,0 +1,28 @@
+{
+ "id": "palacio-opera",
+ "name": "Palacio de la Ópera",
+ "kind": "venue",
+ "place": "A Coruña",
+ "interests": [
+  "opera",
+  "orchestral",
+  "dance",
+  "theater"
+ ],
+ "read": [
+  {
+   "how": "page",
+   "url": "https://palaciodelaopera.com/agenda"
+  },
+  {
+   "how": "ticketing",
+   "url": "https://entradas.ataquilla.com/es/ventaentradas/recintos/115-palacio-de-la-opera"
+  }
+ ],
+ "notes": "Each /evento/ page links its Ataquilla buy URL.",
+ "foundBy": "refresh",
+ "foundAt": "2026-12-02T12:30:00Z",
+ "lastRead": "",
+ "lastNew": "",
+ "status": "active"
+}

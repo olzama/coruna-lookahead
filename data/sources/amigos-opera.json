@@ -1,0 +1,25 @@
+{
+ "id": "amigos-opera",
+ "name": "Amigos de la Ópera de A Coruña",
+ "kind": "organiser",
+ "place": "A Coruña",
+ "interests": [
+  "opera"
+ ],
+ "read": [
+  {
+   "how": "rss",
+   "url": "https://amigosoperacoruna.org/feed/"
+  },
+  {
+   "how": "page",
+   "url": "https://amigosoperacoruna.org"
+  }
+ ],
+ "notes": "",
+ "foundBy": "refresh",
+ "foundAt": "2026-12-02T12:30:00Z",
+ "lastRead": "",
+ "lastNew": "",
+ "status": "active"
+}

@@ -1,0 +1,25 @@
+{
+  "cat": "art",
+  "fit": "Galician painter; texts in Galician.",
+  "fitw": 1,
+  "from": "2026-10-30",
+  "id": "normal-mouras",
+  "note": "Thirty acrylic paintings on territory, Galician legend and women's memory, with poems by Galician writers.",
+  "people": [
+    "Viki Rivadulla"
+  ],
+  "pick": 3,
+  "q": 5,
+  "rare": 0,
+  "series": "normal",
+  "source": "refresh",
+  "src": "https://normal.udc.es/?exhibition=onde-habitan-as-mouras-cartografias-de-nos-de-viki-rivadulla",
+  "t": "Onde habitan as mouras. Cartografías de nós",
+  "to": "2027-01-07",
+  "updatedAt": "2026-12-02T12:17:02Z",
+  "v": "NORMAL (UDC), Paseo de Ronda 47",
+  "who": "Viki Rivadulla",
+  "works": [
+    "Viki Rivadulla"
+  ]
+}

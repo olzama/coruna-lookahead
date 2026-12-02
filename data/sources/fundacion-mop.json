@@ -1,0 +1,25 @@
+{
+ "id": "fundacion-mop",
+ "name": "Fundación MOP (Muelle de Batería)",
+ "kind": "venue",
+ "place": "A Coruña",
+ "interests": [
+  "art"
+ ],
+ "read": [
+  {
+   "how": "rss",
+   "url": "https://www.fundacionmop.org/feed/"
+  },
+  {
+   "how": "page",
+   "url": "https://www.fundacionmop.org"
+  }
+ ],
+ "notes": "Photography exhibitions.",
+ "foundBy": "refresh",
+ "foundAt": "2026-12-02T12:30:00Z",
+ "lastRead": "",
+ "lastNew": "",
+ "status": "active"
+}

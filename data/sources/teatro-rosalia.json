@@ -1,0 +1,23 @@
+{
+ "id": "teatro-rosalia",
+ "name": "Teatro Rosalía de Castro",
+ "kind": "venue",
+ "place": "A Coruña",
+ "interests": [
+  "theater",
+  "dance",
+  "chamber"
+ ],
+ "read": [
+  {
+   "how": "ticketing",
+   "url": "https://entradas.ataquilla.com/es/ventaentradas/recintos/240-teatro-rosalia"
+  }
+ ],
+ "notes": "Also in the city agenda.",
+ "foundBy": "refresh",
+ "foundAt": "2026-12-02T12:30:00Z",
+ "lastRead": "",
+ "lastNew": "",
+ "status": "active"
+}
