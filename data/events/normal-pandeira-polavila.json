@@ -1,0 +1,30 @@
+{
+  "buy": "https://forms.cloud.microsoft/pages/responsepage.aspx?id=PuqhzrJgdU-mwqYCLo-WG-eoQzPriuxAt2JJrCx6Pq1UNUFKRFBPWTQwNU9MNEpUQUY5Q1RaOFZHWS4u&origin=lprLink&route=shorturl",
+  "cat": "music",
+  "dates": [
+    {
+      "d": "2026-12-12",
+      "t": "11:00"
+    }
+  ],
+  "demand": "Only 15 places.",
+  "fit": "Galician traditional music and culture, learned hands-on.",
+  "fitw": 1,
+  "id": "normal-pandeira-polavila",
+  "note": "Hands-on pandeira workshop (11:00–13:30) on rhythms and songs of the Ancares mountains and women as keepers of the oral tradition; bring your own pandeira.",
+  "people": [
+    "Carolina Vázquez Castro"
+  ],
+  "pick": 3,
+  "price": "free, registration required (15 places)",
+  "q": 6,
+  "rare": 1,
+  "series": "normal-patrimonio",
+  "source": "refresh",
+  "src": "https://normal.udc.es/obradoiro/laboratorio-de-patrimonio-material-e-inmaterial-galego-obradoiros-outono-2026/",
+  "t": "Workshop: Imos á polavila! The pandeira of the Ancares",
+  "updatedAt": "2026-12-02T13:10:00Z",
+  "v": "NORMAL (UDC), aula 2.1, Paseo de Ronda 47",
+  "who": "Carolina Vázquez Castro",
+  "works": []
+}
