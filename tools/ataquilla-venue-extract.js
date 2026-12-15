@@ -13,10 +13,12 @@
     await sleep(1200);
   }
   const products = new Map();
-  for (const card of document.querySelectorAll('[class*="style_content__"]')) {
+  // Walk every element's React fiber rather than a card class name:
+  // Ataquilla's generated class names change between releases.
+  for (const card of document.querySelectorAll("body *")) {
     const fk = Object.keys(card).find(k => k.startsWith("__reactFiber"));
     let f = fk && card[fk];
-    for (let i = 0; f && i < 4; i++, f = f.return) {
+    for (let i = 0; f && i < 6; i++, f = f.return) {
       const p = f.memoizedProps && f.memoizedProps.product;
       if (p && p.product_uri) { products.set(p.id, p); break; }
     }
