@@ -12,6 +12,10 @@
  "read": [
   {
    "how": "page",
+   "url": "https://www.palaciodelaopera.com/mec-events-sitemap.xml"
+  },
+  {
+   "how": "page",
    "url": "https://palaciodelaopera.com/agenda"
   },
   {
@@ -19,7 +23,7 @@
    "url": "https://entradas.ataquilla.com/es/ventaentradas/recintos/115-palacio-de-la-opera"
   }
  ],
- "notes": "Each /evento/ page links its Ataquilla buy URL.",
+ "notes": "The event sitemap (mec-events-sitemap.xml) lists every /evento/ page, months ahead of the agenda page, which shows only a few weeks. Each /evento/ page links its exact Ataquilla buy URL; page titles are sometimes copied from another date, so read the programme text. The OSG sells its whole season months ahead (Jan–Jun 2027 on sale by 2026-12-15).",
  "foundBy": "refresh",
  "foundAt": "2026-12-02T12:30:00Z",
  "lastRead": "",

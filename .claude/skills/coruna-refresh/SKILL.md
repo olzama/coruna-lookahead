@@ -41,7 +41,7 @@ Generate the discovery search space fresh each time from the brief:
 - **Look slightly beyond the city** (Santiago, Ferrol, Betanzos) for things of unusual interest, and mark the travel.
 - **Look further ahead** (up to 6 months) for things that will sell out, and note their on-sale dates.
 
-Keep a candidate list with the source of each. Start it from the `leads` collection and from listed events with a `tbc` or no `buy` link. A candidate that cannot be verified this time (no official page yet, date or venue unknown, programme not out) goes to `leads` (id, t, v, when, known, missing, check, leadSrc, foundAt, checkedAt, source) instead of being dropped; delete a lead once it becomes an event or is disproved or past. The scans recheck leads in their horizon.
+Keep a candidate list with the source of each. Start it from the `leads` collection and from listed events with a `tbc` or no `buy` link. A candidate that cannot be verified this time (no official page yet, date or venue unknown, programme not out) goes to `leads` (id, t, v, when, known, missing, check, leadSrc, foundAt, checkedAt, source) instead of being dropped; delete a lead once it becomes an event or is disproved or past. The scans recheck leads in their horizon. Listings and alerts that lack an exact ticket link (no `buy`, a `tbc`, a general calendar as `src`, or an alert still `announced`) are rechecked on every scan and refresh whatever their date: tickets for a season often go on sale months ahead, long after the listing was written.
 
 ## 2. Verify every candidate on an official page
 
